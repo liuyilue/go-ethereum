@@ -1,0 +1,32 @@
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 依赖目录
+node_modules/
+venv/
+env/
+target/
+
+# 敏感信息文件（重点！比如配置、密钥）
+config.json
+.env
+*.key
+*.pem
+
+# 日志和临时文件
+*.log
+*.tmp
+.cache/
+
+# 编译产物
+dist/
+build/
+*.class
+*.exe
